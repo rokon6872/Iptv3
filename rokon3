@@ -1,0 +1,7 @@
+#EXTM3U
+
+#EXTINF:-1,Palki IPTV
+https://iptv-org.github.io/iptv-proxy?url=https://go.iptvpulse.top/palki32.m3u
+
+#EXTINF:-1,HU IPTV
+https://iptv-org.github.io/iptv-proxy?url=https://go.iptvpulse.top/hu9t.m3u
